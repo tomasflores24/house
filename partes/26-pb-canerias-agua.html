@@ -1,0 +1,67 @@
+<!-- CAÑERÍAS DE AGUA PB (capa "Cañerías (agua)") — casa terminada. Termofusión.
+     COLORES: verde = agua de red (sube al tanque; canillas de red adelante y al fondo, a definir, NUNCA unidas a la casa) · azul oscuro = baja del tanque · celeste = agua fría · rojo = agua caliente (con aislación)
+     TANQUE ÚNICO 600 L en el techo, sobre la columna central de 8.40 (ver 37-pa-canerias-agua). Bajada pegada a la pared central, lado lavadero, ~9.10–9.40 m.
+     LAVADERO: bajada → [lugar para PRESURIZADORA con bypass + enchufe] → COLECTOR (una llave por ramal) → fría a todo + termotanque → caliente a todo.
+     MEDIDOR: frente, lado este (A CONFIRMAR con la empresa). Subida por el garage y el pasillo lateral, lejos de la cloaca.
+     REGLAS: nunca por columnas, zapatas (≥50 cm), vigas ni encadenados · las paredes se cruzan por el ladrillo, entre encadenado y viga, a ~30 cm del piso ·
+             donde no hay pared (pasillo → hall, línea 8.40) se pasa POR DEBAJO del encadenado, en camisa, a ~0.60 m de la columna ·
+             bajo piso: camisa y la menor cantidad de uniones · en paredes solo recto (foto antes del revoque) · caliente arriba de la fría ·
+             Ø25 hasta cada ambiente, Ø20 último tramo y todo el caliente al baño PB (llega en 15–20 s) · codo 90° normal, pocos codos -->
+<g id="canerias-agua-pb">
+  <!-- AGUA DE RED: medidor + llave general → bajo el piso del garage, junto a la medianera este → pasillo lateral → sube por la pared este (cara exterior, en cajón) al techo -->
+  <g fill="none" stroke="#2e7d32" stroke-width="1.1" stroke-dasharray="5 2">
+    <polyline points="350,688 355,683 355,398 324,398"/>
+  </g>
+  <rect x="343" y="684" width="12" height="7" fill="#e8f5e9" stroke="#2e7d32" stroke-width="0.8"/>
+  <circle cx="324" cy="398" r="2.2" fill="#2e7d32"/>
+  <g font-size="3.8" fill="#2e7d32">
+    <text x="349" y="681" text-anchor="middle">medidor + llave gral.</text>
+    <text x="327" y="404">sube al tanque (techo)</text>
+  </g>
+
+  <!-- BAJADA DEL TANQUE → lugar presurizadora + bypass → COLECTOR -->
+  <rect x="194.3" y="381" width="6" height="13" fill="#e1f5fe" stroke="#283593" stroke-width="0.9"/>
+  <g font-size="3.6" fill="#283593">
+    <text x="203" y="385">baja del tanque</text>
+    <text x="203" y="389.5">colector (+ presurizadora)</text>
+  </g>
+
+  <!-- AGUA FRÍA -->
+  <g fill="none" stroke="#0288d1" stroke-width="0.9" stroke-dasharray="4 2">
+    <line x1="200.3" y1="392" x2="212" y2="397"/>                         <!-- → termotanque -->
+    <polyline points="200.3,393 200.3,409.5 266,409.5"/>                   <!-- → pileta y lavarropas -->
+    <line x1="200.3" y1="409.5" x2="209" y2="409.5"/>                       <!-- → sube al baño PA -->
+    <polyline points="197,381 197,353 244,353 244,346.4"/>                 <!-- → cocina (cielorraso del lavadero + tabique): bacha -->
+    <polyline points="244,350 271.5,350 271.5,346.4"/>                     <!-- → lavavajillas -->
+    <!-- → baño PB: cruza la pared central a 9.10 (ladrillo) · bajo el piso del pasillo, lejos de la columna · bajo el encadenado 8.40 en camisa · hall · sube a la pared central · pared sur del baño -->
+    <polyline points="194.3,386 162,386 162,474 182,474 182,557 82,557"/>
+  </g>
+  <!-- AGUA CALIENTE (aislada) -->
+  <g fill="none" stroke="#e53935" stroke-width="0.9" stroke-dasharray="4 2">
+    <line x1="234" y1="402" x2="245.3" y2="404"/>                           <!-- → pileta lavadero -->
+    <polyline points="226,394 226,356 250,356 250,346.4"/>                 <!-- → cocina -->
+    <polyline points="222,410.5 213,410.5"/>                               <!-- → sube al baño PA -->
+    <polyline points="212,398 194.3,397 165,397 165,470 185,470 185,555 82,555"/>  <!-- → baño PB Ø20 -->
+  </g>
+  <circle cx="209" cy="409.5" r="1.4" fill="#0288d1"/>
+  <circle cx="213" cy="410.5" r="1.4" fill="#e53935"/>
+  <!-- llave de paso del baño PB -->
+  <rect x="179" y="505" width="6" height="4" fill="#fff" stroke="#0288d1" stroke-width="0.6"/>
+  <path d="M179,505 L185,509 M185,505 L179,509" stroke="#0288d1" stroke-width="0.5"/>
+  <g fill="#0288d1">
+    <circle cx="82" cy="557" r="1.2"/><circle cx="112.7" cy="557" r="1.2"/><circle cx="138.2" cy="557" r="1.2"/><circle cx="170.5" cy="557" r="1.2"/>
+    <circle cx="245.3" cy="409.5" r="1.2"/><circle cx="266" cy="409.5" r="1.2"/>
+  </g>
+  <g font-size="3.6" fill="#555">
+    <text x="174" y="438" text-anchor="middle">bajo piso</text>
+    <text x="174" y="442.5" text-anchor="middle">(camisa)</text>
+  </g>
+
+  <!-- referencia -->
+  <g font-size="4.5">
+    <line x1="238" y1="520" x2="250" y2="520" stroke="#2e7d32" stroke-width="1.1" stroke-dasharray="5 2"/><text x="253" y="521.5" fill="#2e7d32">agua de red</text>
+    <line x1="238" y1="528" x2="250" y2="528" stroke="#283593" stroke-width="1.4"/><text x="253" y="529.5" fill="#283593">baja del tanque</text>
+    <line x1="238" y1="536" x2="250" y2="536" stroke="#0288d1" stroke-width="0.9" stroke-dasharray="4 2"/><text x="253" y="537.5" fill="#0288d1">agua fría</text>
+    <line x1="238" y1="544" x2="250" y2="544" stroke="#e53935" stroke-width="0.9" stroke-dasharray="4 2"/><text x="253" y="545.5" fill="#e53935">agua caliente</text>
+  </g>
+</g>

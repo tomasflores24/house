@@ -1,22 +1,31 @@
-<!-- MUEBLES PA: Baño (3.84 × 2.00m) -->
+<!-- MUEBLES PA: Baño (3.55 × 1.80m) — todo sobre la pared sur: vanitory 1.00 (esquina SO) · bidet (eje a 0.42 del mueble) · inodoro (ejes a 0.75; eje a 0.47 del tabique ducha) · ducha 0.90 al este. Orden: el inodoro lejos del lavamanos (higiene: cepillos) -->
 <g id="muebles-bano-pa" opacity="0.35">
 
-<!-- lavamanos ~1.00m, pared norte, desde x=214 (despejado del arco de puerta) -->
-<rect x="214" y="360" width="34" height="18" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.2" rx="2"/>
-<ellipse cx="231" cy="369" rx="13" ry="6" fill="#bbdefb" stroke="#1565c0" stroke-width="0.8"/>
+<!-- vanitory 1.00 × 0.50 con puerta, esquina SO: adentro, en la esquina, la boca del ducto con tapa; desagüe a la pared (lado este), no al piso -->
+<rect x="194.3" y="394" width="34" height="17" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.2" rx="2"/>
+<!-- bacha corrida al este: el ducto ocupa los primeros 0.30 del mueble -->
+<ellipse cx="218" cy="403" rx="9" ry="5" fill="#bbdefb" stroke="#1565c0" stroke-width="0.8"/>
 
-<!-- bidet, pared sur, casi pegado al tabique ducha -->
-<rect x="252" y="409" width="12" height="19" fill="#e3f2fd" stroke="#555" stroke-width="1.2" rx="3"/>
-<text x="258" y="421" text-anchor="middle" font-size="6" fill="#555">B</text>
+<!-- bidet 0.37 × 0.55, pared sur (eje a 0.42 del vanitory) -->
+<rect x="236.3" y="392.3" width="12.6" height="18.7" fill="#e3f2fd" stroke="#555" stroke-width="1.2" rx="3"/>
+<text x="242.6" y="404" text-anchor="middle" font-size="6" fill="#555">B</text>
 
-<!-- inodoro, pared sur, pegado al tabique ducha -->
-<rect x="267" y="406" width="13" height="22" fill="#e3f2fd" stroke="#555" stroke-width="1.2" rx="3"/>
-<text x="273" y="420" text-anchor="middle" font-size="6" fill="#555">WC</text>
+<!-- inodoro 0.37 × 0.70, pared sur (ejes a 0.75 del bidet; 0.47 al tabique ducha) -->
+<rect x="261.8" y="387.2" width="12.6" height="23.8" fill="#e3f2fd" stroke="#555" stroke-width="1.2" rx="3"/>
+<text x="268.1" y="403" text-anchor="middle" font-size="6" fill="#555">WC</text>
 
-<!-- ducha 90cm × 2.00m, extremo este — entra por el norte -->
-<rect x="282" y="360" width="31" height="68" fill="#b3e5fc" stroke="#0288d1" stroke-width="1" rx="1"/>
-<circle cx="298" cy="412" r="3" fill="none" stroke="#0288d1" stroke-width="1"/>
-<line x1="295" y1="409" x2="301" y2="415" stroke="#0288d1" stroke-width="0.8"/>
-<line x1="301" y1="409" x2="295" y2="415" stroke="#0288d1" stroke-width="0.8"/>
+<!-- ducha 90cm × 1.80m, extremo este — entra por el norte -->
+<rect x="284" y="349.8" width="31" height="61.2" fill="#b3e5fc" stroke="#0288d1" stroke-width="1" rx="1"/>
+<circle cx="300" cy="395" r="3" fill="none" stroke="#0288d1" stroke-width="1"/>
+<line x1="297" y1="392" x2="303" y2="398" stroke="#0288d1" stroke-width="0.8"/>
+<line x1="303" y1="392" x2="297" y2="398" stroke="#0288d1" stroke-width="0.8"/>
 
+</g>
+<!-- hueco piso ducto ropa sucia, esquina SO, dentro del mueble del vanitory (con tapa) (baja al lavadero, misma posición que en 23-pb-muebles-lavadero) -->
+<!-- ducto Ø0.30 (caño PVC 300mm, liso por dentro) -->
+<g id="ducto-ropa-pa">
+<circle cx="201.3" cy="404.2" r="5.1" fill="none" stroke="#6a1b9a" stroke-width="1.5" stroke-dasharray="3,2"/>
+<line x1="197.7" y1="400.6" x2="204.9" y2="407.8" stroke="#6a1b9a" stroke-width="1"/>
+<line x1="204.9" y1="400.6" x2="197.7" y2="407.8" stroke="#6a1b9a" stroke-width="1"/>
+<text x="201.3" y="397" text-anchor="middle" font-size="5" fill="#6a1b9a">ducto</text>
 </g>

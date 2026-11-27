@@ -1,26 +1,62 @@
 <!-- PUERTAS Y ABERTURAS PB -->
-<!-- ventanal norte living -->
-<line x1="83" y1="160" x2="161" y2="160" stroke="#1565c0" stroke-width="5"/>
-<!-- ventanal norte comedor -->
-<line x1="194" y1="160" x2="295" y2="160" stroke="#1565c0" stroke-width="5"/>
+<!-- ventana norte living (~1.80m, centrada: con la pared al comedor se ilumina sola) -->
+<rect x="96.5" y="111.8" width="61.2" height="6.8" fill="#f5f5f5"/>
+<line x1="96.5" y1="112.1" x2="157.7" y2="112.1" stroke="#1565c0" stroke-width="0.5"/>
+<line x1="96.5" y1="118.3" x2="157.7" y2="118.3" stroke="#1565c0" stroke-width="0.5"/>
+<line x1="96.5" y1="115.2" x2="157.7" y2="115.2" stroke="#1565c0" stroke-width="1"/>
+<!-- SALIDA AL PATIO: ventanal corredizo 2 hojas ~2.00m, centrado en el comedor -->
+<rect x="220.6" y="111.8" width="68" height="6.8" fill="#f5f5f5"/>
+<line x1="220.6" y1="113.5" x2="257.6" y2="113.5" stroke="#c62828" stroke-width="1.2"/>
+<line x1="251.6" y1="116.9" x2="288.6" y2="116.9" stroke="#c62828" stroke-width="1.2"/>
 
-<!-- pasillo→living, living↔comedor, comedor↔cocina, pasillo↔cocina: pasos libres, sin puerta ni pared -->
+<!-- pasillo→living, living↔comedor, comedor↔cocina, pasillo↔cocina, pasillo↔lavadero, hall↔guardarropa: pasos libres, sin puerta ni pared -->
 
-<!-- puerta baño PB -->
-<line x1="143" y1="449" x2="143" y2="477" stroke="#c62828" stroke-width="5"/>
-<!-- puerta lavadero oeste -->
-<line x1="180" y1="449" x2="180" y2="477" stroke="#c62828" stroke-width="5"/>
-<!-- puerta lavadero este -->
-<line x1="309" y1="449" x2="309" y2="477" stroke="#c62828" stroke-width="5"/>
-<!-- puerta recibidor -->
-<line x1="176" y1="517" x2="176" y2="545" stroke="#c62828" stroke-width="5"/>
-<!-- VENTANA baño PB (sur, al patio delantero, ~1.00m) -->
-<line x1="88" y1="564" x2="122" y2="564" stroke="#1565c0" stroke-width="5"/>
+<!-- ventana cocina ~0.95m, pared este sobre la mesada de trabajo, al pasillo lateral (separada de la campana) -->
+<rect x="315" y="270" width="6.8" height="30" fill="#f5f5f5"/>
+<line x1="315.3" y1="270" x2="315.3" y2="300" stroke="#1565c0" stroke-width="0.5"/>
+<line x1="321.5" y1="270" x2="321.5" y2="300" stroke="#1565c0" stroke-width="0.5"/>
+<line x1="318.4" y1="270" x2="318.4" y2="300" stroke="#1565c0" stroke-width="1"/>
 
-<!-- PASOS LIBRES: borran strokes de rects en zonas abiertas -->
-<!-- living↔comedor: todo el ancho compartido -->
-<rect x="174" y="163" width="8" height="93" fill="#f5f5f5"/>
-<!-- pasillo↔cocina: 90cm (~30px), centrado en la zona libre (debajo heladera, encima mesada sur) -->
-<rect x="174" y="338" width="8" height="30" fill="#f5f5f5"/>
-<!-- pasillo→recibidor: borra strokes en el paso (la pared en y=428 ya tiene el hueco) -->
-<rect x="141" y="426" width="37" height="8" fill="#f5f5f5"/>
+<!-- puerta baño PB (desde el hall, pared norte del baño) -->
+<rect x="154" y="499.8" width="28" height="3.4" fill="#f5f5f5"/>
+<line x1="182" y1="503.2" x2="182" y2="531.2" stroke="#c62828" stroke-width="1.2"/>
+<path d="M182,531.2 A28,28 0 0 1 154,503.2" fill="none" stroke="#c62828" stroke-width="0.6" opacity="0.7"/>
+<!-- puerta lavadero este (80cm, 9.40–10.22m, parte norte; bisagra al norte) -->
+<rect x="315" y="352.6" width="6.8" height="28" fill="#f5f5f5"/>
+<line x1="315" y1="352.6" x2="287" y2="352.6" stroke="#c62828" stroke-width="1.2"/>
+<path d="M287,352.6 A28,28 0 0 0 315,380.6" fill="none" stroke="#c62828" stroke-width="0.6" opacity="0.7"/>
+<!-- puerta de entrada: garage → hall, puerta de seguridad multianclaje, hueco 0.96 × 2.05 (7.19–8.15m), 0.15 de pared contra la columna de 8.40; abre hacia adentro, bisagras al sur -->
+<rect x="187.5" y="422.9" width="6.8" height="32.6" fill="#f5f5f5"/>
+<line x1="187.5" y1="455.5" x2="156.9" y2="455.5" stroke="#c62828" stroke-width="1.2"/>
+<path d="M156.9,455.5 A30.6,30.6 0 0 1 187.5,424.9" fill="none" stroke="#c62828" stroke-width="0.6" opacity="0.7"/>
+<!-- VENTANA baño PB (sur, al patio delantero): corrediza 1.00 × 0.60, antepecho 1.60, centrada en el baño (1.27–2.27m desde la medianera oeste), sobre inodoro y bidet -->
+<rect x="110.2" y="560.6" width="34" height="6.8" fill="#f5f5f5"/>
+<line x1="110.2" y1="560.9" x2="144.2" y2="560.9" stroke="#1565c0" stroke-width="0.5"/>
+<line x1="110.2" y1="567.1" x2="144.2" y2="567.1" stroke="#1565c0" stroke-width="0.5"/>
+<line x1="110.2" y1="564" x2="144.2" y2="564" stroke="#1565c0" stroke-width="1"/>
+
+<!-- PASOS LIBRES (sin puerta): color de cada ambiente + línea de puntitos -->
+<!-- living↔comedor: PARED (respaldo del sofá) + paso de 1.00m en la punta sur (13.60–14.60m); dejar previsto cajón para corrediza de embutir -->
+<rect x="187.5" y="203.6" width="3.4" height="34" fill="#e5d7f3"/>
+<rect x="190.9" y="203.6" width="3.4" height="34" fill="#fff8e1"/>
+<line x1="190.9" y1="203.6" x2="190.9" y2="237.6" stroke="#888" stroke-width="1" stroke-dasharray="1.5 2"/>
+<!-- hall↔guardarropa: paso libre 0.82 (6.24–7.06m), sin puerta -->
+<rect x="146.7" y="460" width="1.7" height="28" fill="#efebe9"/>
+<rect x="148.4" y="460" width="1.7" height="28" fill="#f1eff5"/>
+<line x1="148.4" y1="460" x2="148.4" y2="488" stroke="#888" stroke-width="1" stroke-dasharray="1.5 2"/>
+<!-- pasillo↔lavadero: paso libre 0.82 (9.40–10.22m), sin puerta, parte norte (los equipos van en la pared sur) -->
+<rect x="187.5" y="352.6" width="3.4" height="28" fill="#f1eff5"/>
+<rect x="190.9" y="352.6" width="3.4" height="28" fill="#cce8e5"/>
+<line x1="190.9" y1="352.6" x2="190.9" y2="380.6" stroke="#888" stroke-width="1" stroke-dasharray="1.5 2"/>
+<!-- pasillo↔cocina: 90cm (~30px), entre la península y la heladera -->
+<rect x="187.5" y="288" width="3.4" height="30" fill="#f1eff5"/>
+<rect x="190.9" y="288" width="3.4" height="30" fill="#e6f3f2"/>
+<line x1="190.9" y1="288" x2="190.9" y2="318" stroke="#888" stroke-width="1" stroke-dasharray="1.5 2"/>
+<!-- comedor↔cocina: abierto de punta a punta (paso + península) -->
+<rect x="194.3" y="235.9" width="120.7" height="1.7" fill="#fff8e1"/>
+<rect x="194.3" y="237.6" width="120.7" height="1.7" fill="#e6f3f2"/>
+<line x1="194.3" y1="237.6" x2="315" y2="237.6" stroke="#888" stroke-width="1" stroke-dasharray="1.5 2"/>
+<!-- pasillo→living: hueco en la pared living/escalera -->
+<rect x="150.1" y="261.4" width="37.4" height="3.4" fill="#e5d7f3"/>
+<rect x="150.1" y="264.8" width="37.4" height="3.4" fill="#f1eff5"/>
+<line x1="150.1" y1="264.8" x2="187.5" y2="264.8" stroke="#888" stroke-width="1" stroke-dasharray="1.5 2"/>

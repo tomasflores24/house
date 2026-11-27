@@ -29,7 +29,8 @@
   <h3>Capas</h3>
   <label><input type="checkbox" data-capa="estructura" checked><span class="capa-dot" style="background:#78909c"></span>Estructura</label>
   <label><input type="checkbox" data-capa="muebles" checked><span class="capa-dot" style="background:#8d6e63"></span>Muebles</label>
-  <label><input type="checkbox" data-capa="canerias"><span class="capa-dot" style="background:#0288d1"></span>Cañerías</label>
+  <label><input type="checkbox" data-capa="desagues"><span class="capa-dot" style="background:#6d4c41"></span>Desagües</label>
+  <label><input type="checkbox" data-capa="canerias"><span class="capa-dot" style="background:#0288d1"></span>Cañerías (agua)</label>
   <label><input type="checkbox" data-capa="electricidad"><span class="capa-dot" style="background:#fbc02d"></span>Electricidad</label>
 
   <!-- AMBIENTES PB -->
@@ -60,7 +61,10 @@
   <label><input type="checkbox" data-amb="homeoffice-pa" data-planta="pa" checked>Oficina</label>
   <label><input type="checkbox" data-amb="bano-pa" data-planta="pa" checked>Baño</label>
   <label><input type="checkbox" data-amb="dorm2" data-planta="pa" checked>Dorm. 2</label>
-  <label><input type="checkbox" data-amb="vestidor2" data-planta="pa" checked>Vestidor 2</label>
+
+  <h3>Celular</h3>
+  <div class="btns"><button onclick="pdfCelu()" style="background:#00897b;color:#fff;padding:7px">📄 PDF para el celu</button></div>
+  <div class="sin-datos">Se abre la ventana de imprimir → Destino: "Guardar como PDF" → Guardar. Sale PB y PA con lo que está tildado.</div>
 
   <div id="estado">Cargando…</div>
 </div>
@@ -86,11 +90,15 @@ const PARTES = [
   { f: '21-pb-columnas.html',          fija: true },
   { f: '22-pb-puertas-ventanas.html',  fija: true },
   { f: '23-pb-muebles-bano.html',       amb: ['bano-pb'],        capa: 'muebles' },
+  { f: '23-pb-muebles-guardarropa.html', amb: ['bano-pb'],      capa: 'muebles' },
   { f: '23-pb-muebles-cocina.html',    amb: ['cocina'],         capa: 'muebles' },
   { f: '23-pb-muebles-comedor.html',   amb: ['comedor'],        capa: 'muebles' },
   { f: '23-pb-muebles-lavadero.html',  amb: ['lavadero'],       capa: 'muebles' },
   { f: '23-pb-muebles-living.html',    amb: ['living'],         capa: 'muebles' },
-  { f: '24-pb-canerias-lavadero.html', amb: ['lavadero'],       capa: 'canerias' },
+  { f: '24-pb-desagues-lavadero.html', amb: ['lavadero'],       capa: 'desagues' },
+  { f: '25-pb-desagues-cloaca.html',  amb: ['bano-pb', 'lavadero', 'cocina', 'garage'], capa: 'desagues' },
+  { f: '26-pb-canerias-agua.html',    amb: ['bano-pb', 'lavadero', 'cocina', 'garage'], capa: 'canerias' },
+  { f: '27-pb-electricidad.html',     amb: ['bano-pb', 'lavadero', 'cocina', 'garage', 'living', 'comedor', 'escalera', 'recibidor'], capa: 'electricidad' },
   { f: '29-pb-fin.html',               fija: true },
   { f: '30-pa-inicio-reglas.html',     fija: true },
   { f: '31-pa-muros-patio.html',       fija: true },
@@ -103,9 +111,9 @@ const PARTES = [
   { f: '35-pa-muebles-homeoffice.html', amb: ['homeoffice-pa'], capa: 'muebles' },
   { f: '35-pa-bano.html',              amb: ['bano-pa'],        capa: 'estructura' },
   { f: '35-pa-muebles-bano.html',     amb: ['bano-pa'],        capa: 'muebles' },
-  { f: '35-pa-canerias-bano.html',    amb: ['bano-pa'],        capa: 'canerias' },
+  { f: '35-pa-desagues-bano.html',    amb: ['bano-pa'],        capa: 'desagues' },
   { f: '36-pa-dorm2.html',             amb: ['dorm2'],          capa: 'estructura' },
-  { f: '37-pa-vestidor2.html',         amb: ['vestidor2'],      capa: 'estructura' },
+  { f: '37-pa-canerias-agua.html',    amb: ['bano-pa', 'escalera-pa'], capa: 'canerias' },
   { f: '38-pa-sin-losa-calle.html',    fija: true },
   { f: '39-pa-columnas.html',          fija: true },
   { f: '49-pa-fin.html',               fija: true },
@@ -153,6 +161,21 @@ async function armar() {
   } catch(e) {
     document.getElementById('estado').textContent = 'Error — ¿Live Server activo?';
   }
+}
+
+// PDF para el celu: PB + PA (lo tildado, sin leyenda), una planta por hoja A4 → imprimir → "Guardar como PDF"
+async function pdfCelu() {
+  const capas = estadoCapas(), ambs = estadoAmbs(), t = '?t=' + Date.now();
+  const casa = await Promise.all(PARTES.map(p => p.f !== '90-leyenda.html' && incluir(p, capas, ambs) ? fetch('partes/' + p.f + t).then(r => r.text()) : ''));
+  const d = new Date(), fecha = d.getDate() + '-' + (d.getMonth() + 1);
+  const doc = casa.join('').replace(/<title>[^<]*<\/title>/, '<title>Plano casa ' + fecha + '<\/title>')
+    .replace('<\/head>', '<style>@page{size:A4;margin:8mm}@media print{body{padding:0}h2{margin:0 0 2mm;font-size:16px;break-after:avoid}h2~h2{break-before:page}svg{height:265mm;width:147mm;max-width:none}}<\/style><\/head>') + '<\/body><\/html>';
+  const w = window.open('', '_blank');
+  w.document.write(doc); w.document.close();
+  let listo = false;
+  const imprimir = () => { if (!listo) { listo = true; w.focus(); w.print(); } };
+  w.onload = imprimir;
+  setTimeout(imprimir, 800);
 }
 
 document.getElementById('panel').addEventListener('change', armar);

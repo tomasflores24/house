@@ -1,41 +1,53 @@
-<!-- pared sur escalera (sin tapar paso pasillo→living) -->
-<rect x="68" y="292" width="75" height="4" fill="#333"/>
+<!-- pared living / escalera (línea 12.80; deja libre el paso pasillo→living x=150.1–187.5) -->
+<rect x="66.8" y="261.4" width="83.3" height="6.8" fill="#333"/>
 
-<!-- ESC U — caja -->
-<rect x="68" y="296" width="75" height="132" fill="#e1d5f5" opacity="0.6" stroke="#9c6aad" stroke-width="2"/>
+<!-- ESCALERA EN U — caja 2.35 × 4.20 (8.50–12.70m). 17 escalones de 17cm, pisada 28cm.
+     1° tramo (este) SUBE hacia el norte: 9 alzadas hasta el descanso (1.53m). Descanso 1.13. 2° tramo (oeste) sigue subiendo hacia el sur: 8 alzadas hasta PA.
+     En PB se corta a ~1.00m: lo que queda por encima del corte va punteado. -->
+<rect x="66.8" y="268.2" width="79.9" height="142.8" fill="#e1d5f5" opacity="0.6" stroke="#9c6aad" stroke-width="2"/>
 
-<!-- RELLANO norte (giro 180°, altura intermedia) -->
-<rect x="68" y="296" width="75" height="26" fill="#c9b5ea" opacity="0.85"/>
-<text x="105" y="307" text-anchor="middle" class="LA" fill="#7b3fa0">Esc.U</text>
-<text x="105" y="317" text-anchor="middle" class="LM" fill="#7b3fa0">2.20 × 4.00m</text>
+<!-- DESCANSO norte (por encima del corte → contorno punteado) -->
+<rect x="66.8" y="268.2" width="79.9" height="38.4" fill="#d9c9f0" opacity="0.6" stroke="#7b3fa0" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="106.8" y="285" text-anchor="middle" class="LA" fill="#7b3fa0">Esc. U</text>
+<text x="106.8" y="297" text-anchor="middle" class="LM" fill="#7b3fa0">2.35 × 4.20m</text>
 
-<!-- divisor central entre brazos -->
-<rect x="101" y="322" width="3" height="106" fill="#7b3fa0" opacity="0.6"/>
+<!-- muro central entre tramos (apoya las dos rampas) -->
+<rect x="105.3" y="306.6" width="3" height="104.4" fill="#7b3fa0" opacity="0.6"/>
 
-<!-- BRAZO ESTE: 1° tramo — sólido (visible desde PB) — entra sur, sube al norte -->
-<line x1="104" y1="328" x2="143" y2="328" stroke="#7b3fa0" stroke-width="0.9"/>
-<line x1="104" y1="340" x2="143" y2="340" stroke="#7b3fa0" stroke-width="0.9"/>
-<line x1="104" y1="352" x2="143" y2="352" stroke="#7b3fa0" stroke-width="0.9"/>
-<line x1="104" y1="364" x2="143" y2="364" stroke="#7b3fa0" stroke-width="0.9"/>
-<line x1="104" y1="376" x2="143" y2="376" stroke="#7b3fa0" stroke-width="0.9"/>
-<line x1="104" y1="388" x2="143" y2="388" stroke="#7b3fa0" stroke-width="0.9"/>
-<line x1="104" y1="400" x2="143" y2="400" stroke="#7b3fa0" stroke-width="0.9"/>
-<line x1="104" y1="412" x2="143" y2="412" stroke="#7b3fa0" stroke-width="0.9"/>
-<line x1="104" y1="424" x2="143" y2="424" stroke="#7b3fa0" stroke-width="0.9"/>
-<!-- flecha ↑ brazo este (entrada PB desde pasillo sur) -->
-<text x="123" y="385" text-anchor="middle" font-size="11" fill="#7b3fa0" opacity="0.85">↑</text>
+<!-- 1° TRAMO (este): escalones bajo el corte = línea llena; sobre el corte = punteado -->
+<line x1="108.3" y1="306.6" x2="146.7" y2="306.6" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="108.3" y1="316.1" x2="146.7" y2="316.1" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="108.3" y1="325.7" x2="146.7" y2="325.7" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="108.3" y1="335.2" x2="146.7" y2="335.2" stroke="#7b3fa0" stroke-width="0.9"/>
+<line x1="108.3" y1="344.7" x2="146.7" y2="344.7" stroke="#7b3fa0" stroke-width="0.9"/>
+<line x1="108.3" y1="354.2" x2="146.7" y2="354.2" stroke="#7b3fa0" stroke-width="0.9"/>
+<line x1="108.3" y1="363.8" x2="146.7" y2="363.8" stroke="#7b3fa0" stroke-width="0.9"/>
+<line x1="108.3" y1="373.3" x2="146.7" y2="373.3" stroke="#7b3fa0" stroke-width="0.9"/>
+<line x1="108.3" y1="382.8" x2="146.7" y2="382.8" stroke="#7b3fa0" stroke-width="0.9"/>
+<!-- línea de corte (~1.00m) -->
+<polyline points="108.3,336 124,332 120,329 146.7,325" fill="none" stroke="#7b3fa0" stroke-width="0.9"/>
 
-<!-- BRAZO OESTE: 2° tramo — discontinuo (por encima del corte de 1m en PB) — llega a PA sur -->
-<line x1="68" y1="328" x2="101" y2="328" stroke="#7b3fa0" stroke-width="0.9" stroke-dasharray="4,3"/>
-<line x1="68" y1="340" x2="101" y2="340" stroke="#7b3fa0" stroke-width="0.9" stroke-dasharray="4,3"/>
-<line x1="68" y1="352" x2="101" y2="352" stroke="#7b3fa0" stroke-width="0.9" stroke-dasharray="4,3"/>
-<line x1="68" y1="364" x2="101" y2="364" stroke="#7b3fa0" stroke-width="0.9" stroke-dasharray="4,3"/>
-<line x1="68" y1="376" x2="101" y2="376" stroke="#7b3fa0" stroke-width="0.9" stroke-dasharray="4,3"/>
-<line x1="68" y1="388" x2="101" y2="388" stroke="#7b3fa0" stroke-width="0.9" stroke-dasharray="4,3"/>
-<line x1="68" y1="400" x2="101" y2="400" stroke="#7b3fa0" stroke-width="0.9" stroke-dasharray="4,3"/>
-<line x1="68" y1="412" x2="101" y2="412" stroke="#7b3fa0" stroke-width="0.9" stroke-dasharray="4,3"/>
-<line x1="68" y1="424" x2="101" y2="424" stroke="#7b3fa0" stroke-width="0.9" stroke-dasharray="4,3"/>
+<!-- 2° TRAMO (oeste): todo por encima del corte = punteado -->
+<line x1="66.8" y1="306.6" x2="105.3" y2="306.6" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="66.8" y1="316.1" x2="105.3" y2="316.1" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="66.8" y1="325.7" x2="105.3" y2="325.7" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="66.8" y1="335.2" x2="105.3" y2="335.2" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="66.8" y1="344.7" x2="105.3" y2="344.7" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="66.8" y1="354.2" x2="105.3" y2="354.2" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="66.8" y1="363.8" x2="105.3" y2="363.8" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="66.8" y1="373.3" x2="105.3" y2="373.3" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="66.8" y1="382.8" x2="105.3" y2="382.8" stroke="#7b3fa0" stroke-width="0.7" stroke-dasharray="3,2"/>
+
+<!-- RECORRIDO: arranque junto al pasillo, sube por el 1° tramo hasta el corte -->
+<circle cx="127.5" cy="397" r="2.2" fill="#7b3fa0"/>
+<line x1="127.5" y1="397" x2="127.5" y2="334" stroke="#7b3fa0" stroke-width="0.9"/>
+<polyline points="124,339 127.5,333 131,339" fill="none" stroke="#7b3fa0" stroke-width="0.9"/>
+<text x="127.5" y="408" text-anchor="middle" font-size="6" font-weight="bold" fill="#7b3fa0">SUBE</text>
+
+<!-- tabique escalera / pasillo (10cm) bajo el 1° tramo; abierto en el arranque sur (0.83m) para entrar desde el pasillo -->
+<rect x="146.7" y="268.2" width="3.4" height="114.6" fill="#333"/>
 
 <!-- PASILLO PB -->
-<rect x="143" y="296" width="33" height="132" fill="#ede8f5" opacity="0.5" stroke="#9c6aad" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="159" y="362" text-anchor="middle" font-size="11" fill="#7b3fa0">Pas.</text>
+<!-- PASILLO único 1.10m: esta parte 8.40–12.70m + hall en 18-pb-recibidor -->
+<rect x="150.1" y="268.2" width="37.4" height="146.2" fill="#ede8f5" opacity="0.5"/>
+<text x="168.8" y="350" text-anchor="middle" font-size="9" font-weight="bold" fill="#7b3fa0" transform="rotate(-90 168.8 350)">Pasillo 1.10m</text>

@@ -1,8 +1,18 @@
 <!-- PATIO DELANTERO -->
-<rect x="68" y="568" width="108" height="132" fill="#e8f5e9" stroke="#3b8a3b" stroke-width="1.5" stroke-dasharray="6 3" rx="3"/>
-<text x="122" y="630" text-anchor="middle" class="LM" fill="#3b8a3b">Patio del.</text>
-<text x="122" y="646" text-anchor="middle" class="LM" fill="#3b8a3b">4m libre</text>
+<rect x="66.8" y="567.4" width="120.7" height="132.6" fill="#e8f5e9" stroke="#3b8a3b" stroke-width="1.5" stroke-dasharray="6 3" rx="3"/>
+<text x="70" y="618" font-size="7" fill="#3b8a3b">Patio delantero</text>
 
-<rect x="60" y="700" width="280" height="3" fill="#333"/>
-<text x="200" y="716" text-anchor="middle" font-size="12" font-weight="bold">CALLE — 0m</text>
-
+<!-- FRENTE (8.85): muro cerrado 3.55+0.20+0.10 · puerta peatonal 0.90 · pilar 0.30 · portón levadizo 3.00 · muro 0.60 -->
+<rect x="60" y="693.2" width="137.7" height="6.8" fill="#333"/>
+<rect x="228.3" y="693.2" width="10.2" height="6.8" fill="#333"/>
+<rect x="340.5" y="693.2" width="20.4" height="6.8" fill="#333"/>
+<!-- puerta peatonal 0.90, abre hacia adentro -->
+<line x1="197.7" y1="693.2" x2="197.7" y2="662.6" stroke="#c62828" stroke-width="1.2"/>
+<path d="M228.3,693.2 A30.6,30.6 0 0 0 197.7,662.6" fill="none" stroke="#c62828" stroke-width="0.6" opacity="0.7"/>
+<!-- portón corredizo 3.00: corre a la izquierda por dentro (detrás de la puerta peatonal y del muro del patio); punteado = abierto -->
+<line x1="238.5" y1="691.5" x2="340.5" y2="691.5" stroke="#c62828" stroke-width="1.2"/>
+<line x1="134.5" y1="689" x2="238.5" y2="689" stroke="#c62828" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.6"/>
+<path d="M300,684 L276,684 M280,681.5 L276,684 L280,686.5" fill="none" stroke="#c62828" stroke-width="0.6" opacity="0.7"/>
+<text x="289.5" y="679" text-anchor="middle" font-size="7" fill="#c62828">portón corredizo 3.00</text>
+<rect x="60" y="700" width="300.9" height="3" fill="#333"/>
+<text x="210" y="716" text-anchor="middle" font-size="12" font-weight="bold">CALLE — 0m</text>

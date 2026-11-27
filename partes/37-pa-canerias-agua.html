@@ -1,0 +1,30 @@
+<!-- CAÑERÍAS DE AGUA PA (capa "Cañerías (agua)") — casa terminada.
+     TANQUE ÚNICO 600 L sobre una base propia ~1.5 m por encima del techo de chapa, apoyada en la COLUMNA CENTRAL de 8.40 y en los encadenados de las paredes que llegan a ella
+     (pilares cortos desde las esperas de PA; lo confirma el calculista; ~650 kg lleno). Las columnas oeste no se usan (no se sabe su hierro).
+     Caños en el techo con grampas y protegidos del sol. Cruzan las losas por pases dejados antes de hormigonar, al lado de la viga.
+     Baño PA: fría y caliente suben del lavadero por un pase dentro del vanitory, van por la pared sur (caliente arriba). Inodoro solo fría. Poca presión sin presurizadora (normal). -->
+<g id="canerias-agua-pa">
+  <!-- base del tanque (1.20 × 1.20) en la esquina de la columna central de 8.40 -->
+  <rect x="153.5" y="377" width="40.8" height="40.8" fill="none" stroke="#283593" stroke-width="0.8" stroke-dasharray="3 2"/>
+  <circle cx="174" cy="397" r="16" fill="#e1f5fe" stroke="#283593" stroke-width="1.2"/>
+  <g font-size="4.5" fill="#283593" text-anchor="middle">
+    <text x="174" y="395" font-weight="bold">TANQUE</text>
+    <text x="174" y="400.5">600 L</text>
+    <text x="172" y="372">base sobre la columna</text>
+  </g>
+  <!-- agua de red: sube por la pared este y llega al tanque por el techo -->
+  <polyline points="324,398 324,362 174,362 174,381" fill="none" stroke="#2e7d32" stroke-width="1.1" stroke-dasharray="5 2"/>
+  <circle cx="324" cy="398" r="2.2" fill="#2e7d32"/>
+  <text x="250" y="360" font-size="3.8" fill="#2e7d32" text-anchor="middle">agua de red, por el techo</text>
+  <!-- bajada (llave de paso a la salida del tanque) -->
+  <line x1="190" y1="390" x2="194.3" y2="388" stroke="#283593" stroke-width="1.4"/>
+  <rect x="194.3" y="381" width="6" height="13" fill="#e1f5fe" stroke="#283593" stroke-width="0.9"/>
+  <!-- baño PA -->
+  <g fill="none" stroke-width="0.9" stroke-dasharray="4 2">
+    <polyline points="209,409.5 300,409.5" stroke="#0288d1"/>
+    <polyline points="213,407.5 300,407.5" stroke="#e53935"/>
+  </g>
+  <circle cx="209" cy="409.5" r="1.4" fill="#0288d1"/>
+  <circle cx="213" cy="407.5" r="1.4" fill="#e53935"/>
+  <g fill="#0288d1"><circle cx="218" cy="409.5" r="1.2"/><circle cx="242.6" cy="409.5" r="1.2"/><circle cx="268.1" cy="409.5" r="1.2"/><circle cx="300" cy="409.5" r="1.2"/></g>
+</g>

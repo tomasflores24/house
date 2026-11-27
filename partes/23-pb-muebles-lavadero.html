@@ -1,15 +1,27 @@
-<!-- MUEBLES PB: Lavadero — ducto en esquina NO, todo a su derecha -->
+<!-- MUEBLES PB: Lavadero — todo sobre la pared sur (alineado con el baño PA de arriba). Orden O→E: canasto (bajo el ducto) · mesada 0.70 (termotanque arriba) · pileta · lavarropas · secarropas · 0.30 libre · bajada Ø110 en la esquina SE -->
 <g id="muebles-lavadero" opacity="0.35">
-<!-- pileta lavadero, justo a la derecha del ducto -->
-<rect x="194" y="394" width="20" height="20" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2" rx="1"/>
-<rect x="197" y="397" width="14" height="14" fill="#e0f2f1" stroke="#00796b" stroke-width="0.8" rx="1"/>
+<!-- canasto ropa sucia 0.50 × 0.50, esquina SO, debajo del ducto (el caño baja 30–40cm del techo) -->
+<rect x="194.3" y="394" width="17" height="17" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1" rx="2"/>
+<!-- mesada 0.70 × 0.60 para separar y doblar ropa -->
+<rect x="211.3" y="390.6" width="23.8" height="20.4" fill="#d7ccc8" stroke="#6d4c41" stroke-width="1"/>
+<!-- pileta lavadero 0.60 × 0.50 -->
+<rect x="235.1" y="394" width="20.4" height="17" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2" rx="1"/>
+<rect x="238.1" y="397" width="14.4" height="11" fill="#e0f2f1" stroke="#00796b" stroke-width="0.8" rx="1"/>
 <!-- lavarropas -->
-<rect x="216" y="394" width="20" height="20" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2" rx="2"/>
-<circle cx="226" cy="404" r="6" fill="none" stroke="#00796b" stroke-width="1"/>
+<rect x="255.5" y="391" width="20.4" height="20" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2" rx="2"/>
+<circle cx="265.7" cy="401" r="6" fill="none" stroke="#00796b" stroke-width="1"/>
 <!-- secarropas -->
-<rect x="238" y="394" width="20" height="20" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2" rx="2"/>
-<circle cx="248" cy="404" r="6" fill="none" stroke="#00796b" stroke-width="1"/>
-<!-- termotanque pared este -->
-<rect x="291" y="418" width="16" height="26" fill="#e3f2fd" stroke="#0277bd" stroke-width="1.5" rx="8"/>
-<text x="299" y="434" text-anchor="middle" font-size="6" fill="#0277bd">TT</text>
+<rect x="275.9" y="391" width="20.4" height="20" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2" rx="2"/>
+<circle cx="286.1" cy="401" r="6" fill="none" stroke="#00796b" stroke-width="1"/>
+<!-- termotanque ÚNICO de la casa (100–120 L), colgado en pared sur arriba de la mesada (base a ≥1.60m, con ménsulas): al lado de la pileta y al medio entre ducha PB y ducha PA -->
+<rect x="212.2" y="394" width="22" height="16" fill="none" stroke="#0277bd" stroke-width="1.2" stroke-dasharray="2.5 1.5" rx="8"/>
+<text x="223.2" y="405" text-anchor="middle" font-size="6" fill="#0277bd">TT</text>
+</g>
+<!-- ducto ropa sucia baja desde baño PA (esquina SO, centro a 0.20 de cada pared: cae al canasto 50×50; misma posición que en 35-pa-muebles-bano) -->
+<!-- ducto Ø0.30 (caño PVC 300mm, liso por dentro) -->
+<g id="ducto-ropa-pb">
+<circle cx="201.3" cy="404.2" r="5.1" fill="none" stroke="#6a1b9a" stroke-width="1.5" stroke-dasharray="3,2"/>
+<line x1="197.7" y1="400.6" x2="204.9" y2="407.8" stroke="#6a1b9a" stroke-width="1"/>
+<line x1="204.9" y1="400.6" x2="197.7" y2="407.8" stroke="#6a1b9a" stroke-width="1"/>
+<text x="201.3" y="397" text-anchor="middle" font-size="5" fill="#6a1b9a">ducto</text>
 </g>

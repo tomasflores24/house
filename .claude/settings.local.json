@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./armar-patio.sh)",
+      "Bash(\"/mnt/c/Program Files/Google/Chrome/Application/chrome.exe\" --headless --disable-gpu --screenshot=\"C:\\\\Users\\\\tomy2\\\\Documents\\\\casa\\\\house\\\\_check_patio.png\" --window-size=560,1500 --hide-scrollbars \"C:\\\\Users\\\\tomy2\\\\Documents\\\\casa\\\\house\\\\patio.html\")"
+    ]
+  }
+}

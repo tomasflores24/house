@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patio Trasero</title>
+<style>
+  body { margin: 0; padding: 10px; background: #f5f5f5; font-family: Arial, sans-serif; }
+  h2 { text-align: center; font-size: 18px; margin: 14px 0 4px; color: #333; }
+  svg { width: 100%; max-width: 500px; display: block; margin: 0 auto; }
+  .LA { font-weight: bold; font-size: 10px; }
+  .LM { font-size: 8px; }
+  .leyenda { max-width: 500px; margin: 10px auto; background: white; border-radius: 8px; padding: 12px; font-size: 13px; }
+  .leyenda div { display: flex; align-items: center; gap: 8px; margin: 5px 0; }
+  .dot { width: 14px; height: 14px; border-radius: 2px; flex-shrink: 0; border: 2px solid white; }
+</style>
+</head>
+<body>
+
+<h2>PATIO TRASERO — 8.66 × 19m</h2>
+<svg viewBox="0 0 400 720" xmlns="http://www.w3.org/2000/svg">
+<!-- 1m=34px  ·  Y: y = 690 - (metro-16)*34   → 16m=690 (casa)  35m=44 (fondo)
+                 X: x = 60 + ancho*34         → 60=medianera oeste  354=medianera este
+     ANCHO COMPLETO 8.66m: acá NO hay pasillo de servicio, el terreno es todo patio -->
+
+<defs>
+  <marker id="flecha" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <polygon points="0 0, 7 3.5, 0 7" fill="#f9a825"/>
+  </marker>
+</defs>
+
+<!-- regla lateral (profundidad desde la calle) -->
+<line x1="44" y1="44" x2="44" y2="690" stroke="#ccc" stroke-width="1.5"/>
+<line x1="36" y1="690" x2="52" y2="690" stroke="#555" stroke-width="2"/><text x="34" y="694" text-anchor="end" font-size="11" font-weight="bold">16m</text>
+<line x1="36" y1="622" x2="52" y2="622" stroke="#bbb" stroke-width="1.5"/><text x="34" y="626" text-anchor="end" font-size="10" fill="#999">18m</text>
+<line x1="36" y1="554" x2="52" y2="554" stroke="#3b8a3b" stroke-width="2.5"/><text x="34" y="558" text-anchor="end" font-size="11" font-weight="bold" fill="#3b8a3b">20m</text>
+<line x1="36" y1="486" x2="52" y2="486" stroke="#bbb" stroke-width="1.5"/><text x="34" y="490" text-anchor="end" font-size="10" fill="#999">22m</text>
+<line x1="36" y1="418" x2="52" y2="418" stroke="#3b8a3b" stroke-width="2.5"/><text x="34" y="422" text-anchor="end" font-size="11" font-weight="bold" fill="#3b8a3b">24m</text>
+<line x1="36" y1="350" x2="52" y2="350" stroke="#bbb" stroke-width="1.5"/><text x="34" y="354" text-anchor="end" font-size="10" fill="#999">26m</text>
+<line x1="36" y1="282" x2="52" y2="282" stroke="#3b8a3b" stroke-width="2.5"/><text x="34" y="286" text-anchor="end" font-size="11" font-weight="bold" fill="#3b8a3b">28m</text>
+<line x1="36" y1="214" x2="52" y2="214" stroke="#bbb" stroke-width="1.5"/><text x="34" y="218" text-anchor="end" font-size="10" fill="#999">30m</text>
+<line x1="36" y1="146" x2="52" y2="146" stroke="#3b8a3b" stroke-width="2.5"/><text x="34" y="150" text-anchor="end" font-size="11" font-weight="bold" fill="#3b8a3b">32m</text>
+<line x1="36" y1="78" x2="52" y2="78" stroke="#bbb" stroke-width="1.5"/><text x="34" y="82" text-anchor="end" font-size="10" fill="#999">34m</text>
+<line x1="36" y1="44" x2="52" y2="44" stroke="#555" stroke-width="2"/><text x="34" y="48" text-anchor="end" font-size="11" font-weight="bold">35m</text>
+
+<!-- regla superior (ancho COMPLETO 8.66m) -->
+<line x1="60" y1="30" x2="354" y2="30" stroke="#ccc" stroke-width="1.5"/>
+<line x1="60" y1="24" x2="60" y2="36" stroke="#555" stroke-width="2"/><text x="60" y="21" text-anchor="middle" font-size="10" font-weight="bold">0</text>
+<line x1="94" y1="24" x2="94" y2="36" stroke="#ddd" stroke-width="1"/><text x="94" y="21" text-anchor="middle" font-size="9" fill="#bbb">1</text>
+<line x1="128" y1="24" x2="128" y2="36" stroke="#ddd" stroke-width="1"/><text x="128" y="21" text-anchor="middle" font-size="9" fill="#bbb">2</text>
+<line x1="162" y1="24" x2="162" y2="36" stroke="#ddd" stroke-width="1"/><text x="162" y="21" text-anchor="middle" font-size="9" fill="#bbb">3</text>
+<line x1="196" y1="24" x2="196" y2="36" stroke="#ddd" stroke-width="1"/><text x="196" y="21" text-anchor="middle" font-size="9" fill="#bbb">4</text>
+<line x1="230" y1="24" x2="230" y2="36" stroke="#ddd" stroke-width="1"/><text x="230" y="21" text-anchor="middle" font-size="9" fill="#bbb">5</text>
+<line x1="264" y1="24" x2="264" y2="36" stroke="#ddd" stroke-width="1"/><text x="264" y="21" text-anchor="middle" font-size="9" fill="#bbb">6</text>
+<line x1="298" y1="24" x2="298" y2="36" stroke="#ddd" stroke-width="1"/><text x="298" y="21" text-anchor="middle" font-size="9" fill="#bbb">7</text>
+<line x1="332" y1="24" x2="332" y2="36" stroke="#ddd" stroke-width="1"/><text x="332" y="21" text-anchor="middle" font-size="9" fill="#bbb">8</text>
+<line x1="354" y1="24" x2="354" y2="36" stroke="#555" stroke-width="2"/><text x="354" y="21" text-anchor="middle" font-size="10" font-weight="bold">8.66</text>
+
+<!-- cuadrícula 1m -->
+<line x1="94" y1="40" x2="94" y2="690" stroke="#e8e8e8" stroke-width="0.8"/>
+<line x1="128" y1="40" x2="128" y2="690" stroke="#e8e8e8" stroke-width="0.8"/>
+<line x1="162" y1="40" x2="162" y2="690" stroke="#e8e8e8" stroke-width="0.8"/>
+<line x1="196" y1="40" x2="196" y2="690" stroke="#e8e8e8" stroke-width="0.8"/>
+<line x1="230" y1="40" x2="230" y2="690" stroke="#e8e8e8" stroke-width="0.8"/>
+<line x1="264" y1="40" x2="264" y2="690" stroke="#e8e8e8" stroke-width="0.8"/>
+<line x1="298" y1="40" x2="298" y2="690" stroke="#e8e8e8" stroke-width="0.8"/>
+<line x1="332" y1="40" x2="332" y2="690" stroke="#e8e8e8" stroke-width="0.8"/>
+<line x1="38" y1="622" x2="360" y2="622" stroke="#f0f0f0" stroke-width="0.8"/>
+<line x1="38" y1="554" x2="360" y2="554" stroke="#3b8a3b" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.35"/>
+<line x1="38" y1="486" x2="360" y2="486" stroke="#f0f0f0" stroke-width="0.8"/>
+<line x1="38" y1="418" x2="360" y2="418" stroke="#3b8a3b" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.35"/>
+<line x1="38" y1="350" x2="360" y2="350" stroke="#f0f0f0" stroke-width="0.8"/>
+<line x1="38" y1="282" x2="360" y2="282" stroke="#3b8a3b" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.35"/>
+<line x1="38" y1="214" x2="360" y2="214" stroke="#f0f0f0" stroke-width="0.8"/>
+<line x1="38" y1="146" x2="360" y2="146" stroke="#3b8a3b" stroke-width="0.8" stroke-dasharray="5 4" opacity="0.35"/>
+<line x1="38" y1="78" x2="360" y2="78" stroke="#f0f0f0" stroke-width="0.8"/>
+
+<!-- SUPERFICIE DEL PATIO (base verde, ancho completo 8.66m) -->
+<rect x="68" y="44" width="286" height="646" fill="#e8f5e9"/>
+
+<!-- MEDIANERA OESTE (existente, dueño anterior) -->
+<rect x="60" y="38" width="8" height="658" fill="#555"/>
+<text x="57" y="360" text-anchor="middle" font-size="8" fill="#888" transform="rotate(-90 57 360)">Medianera oeste (existente)</text>
+
+<!-- MEDIANERA ESTE (pared del vecino, límite) -->
+<rect x="354" y="38" width="6" height="658" fill="#555" opacity="0.7"/>
+<text x="370" y="360" text-anchor="middle" font-size="9" fill="#777" transform="rotate(-90 370 360)">Medianera este (vecino)</text>
+
+<!-- PARED NORTE DE LA CASA (metro 16) -->
+<rect x="60" y="690" width="254" height="6" fill="#333"/>
+<text x="187" y="710" text-anchor="middle" font-size="10" font-weight="bold" fill="#555">CASA — pared norte (16m)</text>
+<!-- ventanal living (norte) -->
+<line x1="83" y1="688" x2="161" y2="688" stroke="#1565c0" stroke-width="5"/>
+<!-- ventanal comedor (norte) -->
+<line x1="194" y1="688" x2="295" y2="688" stroke="#1565c0" stroke-width="5"/>
+
+<!-- BOCA DEL PASILLO DE SERVICIO (viene del frente por el este y muere acá) -->
+<rect x="314" y="690" width="40" height="6" fill="#ddd"/>
+
+<!-- MURO DE FONDO (metro 35) -->
+<rect x="60" y="38" width="300" height="6" fill="#555"/>
+
+<!-- PÉRGOLA — arranca pegada a la pared de la casa (16.0m), 2.50m hacia el patio (hasta 18.5m),
+     todo el ancho. Listones + parra (hoja caduca). No hay alero ni ningún otro techo.
+     Verano: la parra tapa el ventanal al 100%.
+     Invierno: se cae la hoja y con 2.50m entra ~1.80m de sol adentro del living/comedor. -->
+<rect x="68" y="605" width="286" height="85" fill="#c5e1a5" opacity="0.35" stroke="#7cb342" stroke-width="2" rx="3"/>
+<line x1="85" y1="605" x2="85" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="102" y1="605" x2="102" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="119" y1="605" x2="119" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="136" y1="605" x2="136" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="153" y1="605" x2="153" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="170" y1="605" x2="170" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="187" y1="605" x2="187" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="204" y1="605" x2="204" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="221" y1="605" x2="221" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="238" y1="605" x2="238" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="255" y1="605" x2="255" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="272" y1="605" x2="272" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="289" y1="605" x2="289" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="306" y1="605" x2="306" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="323" y1="605" x2="323" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<line x1="340" y1="605" x2="340" y2="690" stroke="#8d6e63" stroke-width="1.2" opacity="0.75"/>
+<text x="200" y="622" text-anchor="middle" class="LA" fill="#33691e">PÉRGOLA + PARRA (caduca)</text>
+<text x="200" y="634" text-anchor="middle" class="LM" fill="#33691e">8.66 × 2.50m — desde la pared</text>
+
+<!-- MESA EXTERIOR 8 personas (2.20 × 0.90m), suelta al centro-este, libre de la parrilla -->
+<rect x="150" y="648" width="75" height="31" fill="#8d6e63" opacity="0.5" stroke="#5d4037" stroke-width="1.5" rx="2"/>
+<text x="187" y="668" text-anchor="middle" class="LM" fill="#4e342e">Mesa 8p</text>
+
+<!-- CIRCULACIÓN ESTE: el pasillo de servicio desemboca acá y sigue al fondo, siempre libre -->
+<path d="M 334 686 L 334 596" fill="none" stroke="#607d8b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#flecha)"/>
+<text x="345" y="650" text-anchor="middle" font-size="7" fill="#607d8b" transform="rotate(-90 345 650)">paso libre</text>
+
+<!-- PARRILLA FIJA de mampostería — mostrador único contra la pared OESTE, dentro de la
+     pérgola (16.0–18.5m), 2.50m de largo × 0.60m de fondo. No sobresale de la pérgola.
+     Va al oeste porque el este es la salida del pasillo de servicio y debe quedar libre.
+     Orden desde la casa hacia el fondo: canilla 0.50m · mesada 1.00m · asador 1.00m.
+     El asador va en el extremo NORTE (a 1.50m de la casa) para alejar el humo del ventanal. -->
+
+<!-- interrupción de la pérgola sobre el asador (hueco para el caño de humo) -->
+<rect x="64" y="601" width="32" height="42" fill="#e8f5e9"/>
+
+<!-- canilla / pileta chica (pegada a la casa) -->
+<rect x="68" y="673" width="20" height="17" fill="#90caf9" opacity="0.4" stroke="#1565c0" stroke-width="1.2" rx="2"/>
+<circle cx="78" cy="676" r="1.5" fill="#1565c0"/>
+
+<!-- mesada -->
+<rect x="68" y="639" width="20" height="34" fill="#9e9e9e" opacity="0.5" stroke="#616161" stroke-width="1.2"/>
+
+<!-- asador -->
+<rect x="68" y="605" width="20" height="34" fill="#8d6e63" opacity="0.55" stroke="#5d4037" stroke-width="2" rx="2"/>
+<rect x="71" y="608" width="14" height="28" fill="#c62828" opacity="0.35" stroke="#c62828" stroke-width="1"/>
+<line x1="72" y1="614" x2="84" y2="614" stroke="#c62828" stroke-width="1"/>
+<line x1="72" y1="620" x2="84" y2="620" stroke="#c62828" stroke-width="1"/>
+<line x1="72" y1="626" x2="84" y2="626" stroke="#c62828" stroke-width="1"/>
+<line x1="72" y1="632" x2="84" y2="632" stroke="#c62828" stroke-width="1"/>
+
+<!-- campana + caño de humo: sale POR ENCIMA de la pérgola (la parra no pasa por acá) -->
+<rect x="64" y="601" width="32" height="42" fill="none" stroke="#757575" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="104" y="622" text-anchor="middle" font-size="7" fill="#616161" transform="rotate(-90 104 622)">campana + caño</text>
+
+<text x="97" y="658" text-anchor="middle" font-size="9" font-weight="bold" fill="#4e342e" transform="rotate(-90 97 658)">PARRILLA</text>
+<text x="108" y="658" text-anchor="middle" font-size="7" fill="#4e342e" transform="rotate(-90 108 658)">2.50 × 0.60m</text>
+
+<!-- BAÑO CHICO — ETAPA 2 (punteado). Pared OESTE, justo después de la pérgola (18.5–19.7m).
+     1.20 × 1.50m: mínimo funcional para inodoro + bacha chica, uso ocasional.
+     Sobre la misma pared que la parrilla → comparte el tramo de agua y cloaca (una sola zanja).
+     El lado este queda libre para circular del pasillo a la pileta y al fondo. -->
+<rect x="68" y="564" width="51" height="41" fill="#fff" opacity="0.7" stroke="#c62828" stroke-width="2" stroke-dasharray="6 4" rx="2"/>
+
+<!-- inodoro -->
+<rect x="72" y="568" width="19" height="14" fill="#90a4ae" opacity="0.6" stroke="#546e7a" stroke-width="1" rx="4"/>
+<!-- bacha chica -->
+<rect x="72" y="588" width="14" height="10" fill="#90a4ae" opacity="0.6" stroke="#546e7a" stroke-width="1" rx="2"/>
+<!-- puerta (mira al este, hacia el patio) -->
+<line x1="119" y1="572" x2="119" y2="597" stroke="#c62828" stroke-width="4"/>
+
+<text x="102" y="578" text-anchor="middle" font-size="8" font-weight="bold" fill="#c62828">BAÑO</text>
+<text x="102" y="589" text-anchor="middle" font-size="7" fill="#c62828">1.20×1.50</text>
+<text x="102" y="599" text-anchor="middle" font-size="6" fill="#c62828">ETAPA 2</text>
+
+<!-- PILETA — prefabricada de fibra 6.00 × 3.00m (prof. 1.20–1.50m), 21.50–27.50m -->
+<!-- Cerca de la casa: control visual desde cocina/comedor y cañería corta.
+     Corrida al este: la medianera oeste sombrea su franja de 15 a 19hs, horario de pileta.
+     Sin deck fijo al oeste: queda césped, no resta superficie verde. -->
+
+<!-- borde oeste mínimo para caminar mojado (0.60m) -->
+<rect x="205" y="289" width="20" height="224" fill="#eceff1" stroke="#b0bec5" stroke-width="1" rx="2"/>
+
+<!-- espejo de agua -->
+<rect x="225" y="299" width="102" height="204" fill="#b3e5fc" stroke="#1565c0" stroke-width="2.5" rx="4"/>
+<line x1="225" y1="350" x2="327" y2="350" stroke="#1565c0" stroke-width="0.8" opacity="0.4"/>
+<line x1="225" y1="401" x2="327" y2="401" stroke="#1565c0" stroke-width="0.8" opacity="0.4"/>
+<line x1="225" y1="452" x2="327" y2="452" stroke="#1565c0" stroke-width="0.8" opacity="0.4"/>
+<text x="276" y="387" text-anchor="middle" class="LA" fill="#01579b">PILETA</text>
+<text x="276" y="399" text-anchor="middle" class="LM" fill="#01579b">6.00 × 3.00m</text>
+<text x="276" y="411" text-anchor="middle" font-size="8" fill="#01579b">prefabricada · prof. 1.20–1.50</text>
+
+<!-- borde este, contra medianera: mínimo para equipo/skimmer -->
+<rect x="327" y="299" width="27" height="204" fill="#eceff1" stroke="#b0bec5" stroke-width="1" rx="2"/>
+<text x="341" y="401" text-anchor="middle" font-size="7" fill="#78909c" transform="rotate(-90 341 401)">borde 0.60m</text>
+
+<!-- ÁRBOL DE HOJA CADUCA — contra medianera oeste, metro ~22.5 (a la altura de la pileta) -->
+<!-- Sombrea la zona de pileta/estar de tarde, que no tiene techo. La pérgola ya se autosombra
+     con la parra, así que el árbol no va ahí. Separado ~2.5m del baño y de la parrilla.
+     Frena el sol de tarde del noroeste (15–19hs, 15–30° de altura): viene casi horizontal y
+     pasa por debajo de cualquier techo, solo lo para algo vertical. En invierno pierde la
+     hoja y deja pasar el sol. Sugerido: crespón (Lagerstroemia) o ciruelo de jardín, 5–6m,
+     raíz no invasiva. Evitar jacarandá / liquidámbar (porte y raíz). -->
+<circle cx="125" cy="469" r="50" fill="#66bb6a" opacity="0.3" stroke="#388e3c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="125" cy="469" r="6" fill="#5d4037"/>
+<text x="125" y="450" text-anchor="middle" class="LA" fill="#2e7d32">ÁRBOL</text>
+<text x="125" y="461" text-anchor="middle" font-size="8" fill="#2e7d32">hoja caduca</text>
+<text x="125" y="492" text-anchor="middle" font-size="8" fill="#2e7d32">copa ~3.00m</text>
+
+<!-- CÉSPED LIBRE — 27.50 a 35.00m, todo el ancho -->
+<rect x="68" y="44" width="286" height="255" fill="#c8e6c9" stroke="#3b8a3b" stroke-width="2" rx="3"/>
+<text x="211" y="58" text-anchor="middle" font-size="10" font-weight="bold" fill="#33691e">FONDO (35m) — noroeste</text>
+<text x="211" y="245" text-anchor="middle" class="LA" fill="#2e7d32">CÉSPED LIBRE</text>
+<text x="211" y="257" text-anchor="middle" class="LM" fill="#2e7d32">8.66 × 7.50m = 65m²</text>
+<text x="211" y="269" text-anchor="middle" font-size="8" fill="#2e7d32">chicos / perro — sin obstáculos</text>
+
+<!-- ASOLEAMIENTO (lat. ~34.5°S) — mediodía: invierno 32° · equinoccio 55° · verano 79° -->
+<g id="capa-sol" opacity="0.95">
+  <!-- sol de tarde de verano, desde el noroeste, casi horizontal -->
+  <line x1="88" y1="76" x2="158" y2="146" stroke="#f9a825" stroke-width="2.5" marker-end="url(#flecha)"/>
+  <text x="96" y="158" font-size="8" font-weight="bold" fill="#ef6c00">SOL TARDE VERANO</text>
+  <text x="96" y="168" font-size="8" fill="#ef6c00">NO · 15–19hs · 15–30° de altura</text>
+  <text x="96" y="178" font-size="8" fill="#ef6c00">lo frena el ÁRBOL (vertical)</text>
+
+  <!-- sol de invierno al mediodía, desde el norte, bajo -->
+  <line x1="272" y1="76" x2="272" y2="146" stroke="#f9a825" stroke-width="2.5" marker-end="url(#flecha)"/>
+  <text x="240" y="158" font-size="8" font-weight="bold" fill="#ef6c00">SOL INVIERNO 32°</text>
+  <text x="240" y="168" font-size="8" fill="#ef6c00">entra ~1.80m adentro del living</text>
+  <text x="240" y="178" font-size="8" fill="#ef6c00">con la pérgola de 2.50m sin hoja</text>
+</g>
+
+</svg>
+
+<div class="leyenda">
+  <div><div class="dot" style="background:#c5e1a5;border-color:#7cb342"></div><b>Pérgola + parra</b> — listones con hoja caduca, 8.66 × 2.50m desde la pared</div>
+  <div><div class="dot" style="background:#8d6e63"></div><b>Parrilla fija</b> — pared oeste, 2.50 × 0.60m: canilla + mesada + asador</div>
+  <div><div class="dot" style="background:#fff;border-color:#c62828"></div><b>Punteado rojo</b> — baño chico 1.20×1.50m, etapa 2 (inodoro + bacha)</div>
+  <div><div class="dot" style="background:#b3e5fc;border-color:#1565c0"></div><b>Pileta</b> — prefabricada 6.00 × 3.00m, prof. 1.20–1.50m</div>
+  <div><div class="dot" style="background:#66bb6a"></div><b>Árbol</b> — hoja caduca (crespón / ciruelo), pared oeste junto a la pileta</div>
+  <div><div class="dot" style="background:#c8e6c9;border-color:#3b8a3b"></div><b>Césped libre</b> — 65m² al fondo, sin obstáculos</div>
+  <div><div class="dot" style="background:#f9a825"></div><b>Naranja</b> — asoleamiento</div>
+
+  <div style="margin-top:10px;display:block;font-size:12px;color:#444;line-height:1.5">
+    <b>Por qué la pérgola mide 2.50m:</b><br>
+    En verano la parra tiene hoja y tapa el ventanal al 100%. En invierno se cae la hoja y el sol
+    entra ~1.80m adentro del living/comedor. A partir de <b>3.70m</b> desde la pared la sombra
+    taparía el ventanal entero incluso en invierno — por eso no conviene hacerla más larga.<br><br>
+    <b>Parrilla al oeste, no al este:</b> el lado este es donde desemboca el pasillo de servicio y
+    tiene que quedar libre para circular hacia la pileta y el fondo. Al oeste se aprovecha el
+    mostrador completo de 2.50m sin recortar nada.<br><br>
+    <b>Fuego bajo la pérgola:</b> el asador va en el extremo norte (a 1.50m de la casa) con
+    <b>campana y caño de humo que sale por encima de la pérgola</b>. Justo sobre el asador la
+    pérgola se interrumpe y la parra no pasa por ahí — el calor mata la planta y madera seca sobre
+    fuego abierto es riesgo.<br><br>
+    <b>El sol de tarde lo resuelve el árbol.</b> Viene del noroeste a 15–30° de altura: pasa por
+    debajo de cualquier techo horizontal. Solo lo frena algo vertical.<br><br>
+    <b>Obra:</b> el costo real del baño de patio es el desagüe cloacal (~20m de caño al frente, 1–2%
+    de pendiente). Conviene dejarlo previsto en la misma zanja que el agua de la parrilla y la
+    pileta, aunque el baño se construya más adelante.
+  </div>
+  <div style="margin-top:8px;font-size:12px;color:#555">Cuadrícula 1m×1m · Escala 1m=34px · Patio 8.66 × 19m (metro 16 al 35) · Norte=arriba</div>
+</div>
+</body>
+</html>

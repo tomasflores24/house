@@ -1,16 +1,18 @@
-<!-- medianera oeste -->
-<rect x="60" y="60" width="8" height="640" fill="#555"/>
-<!-- pared este -->
-<rect x="309" y="156" width="5" height="544" fill="#555" opacity="0.7"/>
-<!-- pasillo lateral -->
-<rect x="314" y="156" width="26" height="544" fill="#ddd" opacity="0.5"/>
-<text x="327" y="428" text-anchor="middle" font-size="10" fill="#888" transform="rotate(-90 327 428)">Pasillo 1m</text>
-<!-- muro central -->
-<rect x="176" y="156" width="4" height="544" fill="#444" opacity="0.7"/>
+<!-- medianera oeste (muro existente; las columnas oeste quedan metidas en ella) -->
+<rect x="60" y="60" width="6.8" height="640" fill="#555"/>
+<!-- pared este — del metro 8.30 (y=417.8) al 17.30 (y=111.8): adelante el garage ocupa el ancho completo, no hay pasillo -->
+<rect x="315" y="111.8" width="6.8" height="306" fill="#555" opacity="0.7"/>
+<!-- pasillo lateral — de la columna este (321.8) a la pared del vecino (360.9) = 39.1px = 1.15m (medido: varía 1.10–1.20) -->
+<rect x="321.8" y="111.8" width="39.1" height="306" fill="#ddd" opacity="0.5"/>
+<text x="341.4" y="265" text-anchor="middle" font-size="10" fill="#888" transform="rotate(-90 341.4 265)">Pasillo 1.15m</text>
+<!-- medianera este (pared del vecino; no se levanta pared propia) -->
+<rect x="360.9" y="60" width="5" height="640" fill="#555" opacity="0.7"/>
+<!-- muro central (sobre el encadenado, x=187.5–194.3) -->
+<rect x="187.5" y="111.8" width="6.8" height="455.6" fill="#444" opacity="0.7"/>
 
-<!-- PATIO TRASERO -->
-<rect x="68" y="60" width="246" height="96" fill="#c8e6c9" stroke="#3b8a3b" stroke-width="2" rx="3"/>
-<text x="191" y="98" text-anchor="middle" class="LA" fill="#2e7d32">Patio trasero</text>
-<text x="191" y="114" text-anchor="middle" class="LM" fill="#2e7d32">8.66 × 19m</text>
-<rect x="68" y="156" width="246" height="4" fill="#555"/>
-
+<!-- PATIO TRASERO — ancho COMPLETO: del metro 17.30 al 35 no hay pasillo de servicio -->
+<rect x="66.8" y="60" width="294.1" height="51.8" fill="#c8e6c9" stroke="#3b8a3b" stroke-width="2" rx="3"/>
+<text x="214" y="78" text-anchor="middle" class="LA" fill="#2e7d32">Patio trasero</text>
+<text x="214" y="91" text-anchor="middle" class="LM" fill="#2e7d32">8.66 × 17.70m</text>
+<text x="214" y="103" text-anchor="middle" font-size="8" fill="#2e7d32">ver plano aparte: patio.html</text>
+<rect x="60" y="111.8" width="261.8" height="6.8" fill="#555"/>

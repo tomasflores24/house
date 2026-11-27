@@ -1,19 +1,39 @@
-<!-- MUEBLES PB: Cocina -->
+<!-- MUEBLES PB: Cocina abierta — península LIMPIA al norte (servir) + este (mesada bajo ventana + hornallas con extractor) + sur (heladera + bacha + LV). Sin desayunador -->
+<!-- flujo: heladera → bacha → mesada → hornallas → península → comedor -->
 <g id="muebles-cocina" opacity="0.35">
-<!-- heladera 70×70cm, esquina NO (cerca entrada comedor) -->
-<rect x="180" y="263" width="24" height="24" fill="#b2dfdb" stroke="#00796b" stroke-width="1.5" rx="1"/>
-<line x1="192" y1="263" x2="192" y2="287" stroke="#00796b" stroke-width="0.8"/>
-<!-- mesada pared este (L vertical) -->
-<rect x="289" y="267" width="20" height="107" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2"/>
-<!-- bacha en pared este, hacia el norte, ~1m de counter a cada lado -->
-<rect x="289" y="285" width="20" height="27" fill="#e0f2f1" stroke="#00796b" stroke-width="1.2" rx="1"/>
-<rect x="292" y="288" width="14" height="21" fill="#b2ebf2" stroke="#00796b" stroke-width="0.8" rx="1"/>
-<!-- hornallas en pared este, cerca del sur → ducto sale por pared este al pasillo lateral -->
-<rect x="289" y="350" width="20" height="20" fill="#80cbc4" stroke="#00796b" stroke-width="1"/>
-<circle cx="294" cy="355" r="3" fill="none" stroke="#00796b" stroke-width="0.8"/>
-<circle cx="304" cy="355" r="3" fill="none" stroke="#00796b" stroke-width="0.8"/>
-<circle cx="294" cy="365" r="3" fill="none" stroke="#00796b" stroke-width="0.8"/>
-<circle cx="304" cy="365" r="3" fill="none" stroke="#00796b" stroke-width="0.8"/>
-<!-- mesada pared sur (L horizontal) -->
-<rect x="180" y="374" width="129" height="20" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2"/>
+<!-- mesada pared este, toda la pared -->
+<rect x="295" y="237.6" width="20" height="108.8" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2"/>
+<!-- PENÍNSULA LIMPIA ~2.00m (deja paso de 1.00 al comedor), abierta al comedor: servir, pasar platos, café de parado, apoyar compras -->
+<rect x="228.3" y="237.6" width="66.7" height="24" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2"/>
+<text x="261.6" y="252" text-anchor="middle" font-size="6" fill="#00796b">península</text>
+<!-- esquina NE: estación de café / microondas (bajo: esquinero con carrusel) -->
+<text x="305" y="250" text-anchor="middle" font-size="4.5" fill="#00796b">café</text>
+<!-- hornallas (+ horno abajo), pared este mitad sur; mesada libre al norte bajo la ventana -->
+<rect x="295" y="301.2" width="20" height="20" fill="#80cbc4" stroke="#00796b" stroke-width="1"/>
+<circle cx="300" cy="306.2" r="3" fill="none" stroke="#00796b" stroke-width="0.8"/>
+<circle cx="310" cy="306.2" r="3" fill="none" stroke="#00796b" stroke-width="0.8"/>
+<circle cx="300" cy="316.2" r="3" fill="none" stroke="#00796b" stroke-width="0.8"/>
+<circle cx="310" cy="316.2" r="3" fill="none" stroke="#00796b" stroke-width="0.8"/>
+<!-- heladera 70×70cm, pared sur esquina SO (bisagra contra pared oeste) -->
+<rect x="194.3" y="322.4" width="24" height="24" fill="#b2dfdb" stroke="#00796b" stroke-width="1.5" rx="1"/>
+<line x1="194.3" y1="334.4" x2="218.3" y2="334.4" stroke="#00796b" stroke-width="0.8"/>
+<!-- mesada pared sur -->
+<rect x="218.3" y="326.4" width="76.7" height="20" fill="#b2dfdb" stroke="#00796b" stroke-width="1.2"/>
+<!-- BACHA 0.80 en mesada sur: espalda con espalda con el lavadero (comparten agua y desagüe) -->
+<rect x="234" y="327.4" width="27" height="18" fill="#e0f2f1" stroke="#00796b" stroke-width="1.2" rx="1"/>
+<rect x="237" y="330.4" width="21" height="12" fill="#b2ebf2" stroke="#00796b" stroke-width="0.8" rx="1"/>
+<!-- lavavajillas bajo mesada junto a la bacha (opcional) -->
+<rect x="262" y="327.4" width="19" height="18" fill="none" stroke="#00796b" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="271.5" y="338.2" text-anchor="middle" font-size="5" fill="#00796b">LV</text>
+<!-- esquina SE: esquinero con carrusel para ollas y sartenes (junto a hornallas) -->
+<text x="305" y="338.2" text-anchor="middle" font-size="4.5" fill="#00796b">ollas</text>
+</g><!-- EXTRACTOR: campana 60–90cm sobre hornallas (0.65–0.75m arriba), 600–800 m³/h, caño Ø150 directo por la pared este al pasillo lateral -->
+<g id="extractor-cocina">
+<rect x="293" y="299.2" width="22" height="24" fill="none" stroke="#616161" stroke-width="1.2" stroke-dasharray="3 2"/>
+<line x1="315" y1="311.2" x2="341" y2="311.2" stroke="#616161" stroke-width="2"/>
+<polyline points="337,307.2 341,311.2 337,315.2" fill="none" stroke="#616161" stroke-width="1.2"/>
+<text x="341" y="305.2" text-anchor="middle" font-size="5" fill="#616161">extractor</text>
+<!-- rejilla de ventilación obligatoria (gas), parte baja pared este, esquina SE -->
+<rect x="315" y="328" width="6.8" height="12" fill="#fff" stroke="#2e7d32" stroke-width="1"/>
+<text x="330" y="337" text-anchor="middle" font-size="5" fill="#2e7d32">rej.</text>
 </g>

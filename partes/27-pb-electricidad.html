@@ -1,0 +1,155 @@
+<!-- ELECTRICIDAD PB (capa "Electricidad") — casa terminada. Monofásico 220 V.
+     PILAR (esquina SO, medidor + térmica) → zanja junto a la medianera oeste (0.30 de la medianera, a 0.60–0.70, lejos del pozo y de la CI 1)
+       → pasa POR DEBAJO del encadenado 4.00 entre la zapata oeste y la CI 1 (a ~0.65 de la medianera) → bajo el piso del baño, en caño rígido continuo, SIN uniones
+       → bajo el piso del guardarropa → sube pegado al tabique este del guardarropa → TABLERO PRINCIPAL (TP, de aplicar, centro a 1.50) + router al lado.
+       Caños: Ø50 rígido = alimentador (cable subterráneo 2×10 mm² + tierra 10 mm²) · Ø25 aparte = datos (fibra / internet). Cinta de "peligro" 20 cm arriba.
+     TABLERO PRINCIPAL (36 módulos): general 2×40 A · 3 disyuntores 30 mA
+       DD1: C1 luces PB (1.5 mm², 10 A) · C2 tomas PB (2.5, 16 A) · C3 tomas cocina mesada + campana (2.5, 16 A) · C4 exterior / garage / portón (2.5, 16 A)
+       DD2: C5 lavarropas · C6 secarropas · C7 termotanque · C8 lavavajillas / horno eléctrico (reserva)   (2.5 mm², 16 A c/u; 4 mm² y 20 A si el secarropas pasa 2.5 kW)
+       DD3: C9 aire living · C10 aire comedor (reserva) · C11 heladera (sola) · C12 bomba presurizadora (sola, 10 A curva C)
+       C13: seccional PA (3×6 mm², 32 A) por la montante 2×Ø40 de la viga 8.40 (un Ø40 potencia, el otro datos). La PA tiene su propio disyuntor.
+     CAÑOS: Ø20 luces y tomas · Ø25 circuitos especiales (TUE) · nunca por columnas · bajadas de la losa a las paredes por los PASES (P1–P9) dejados en el encadenado superior.
+     ALTURAS: tomas 0.30 · sobre mesada 1.10–1.20 · llaves 1.10 · aire 2.25 · termotanque 2.10 · campana 2.00 · extractor baño ≥2.30 (fuera de la zona de la ducha) -->
+<g id="capa-electricidad">
+  <defs>
+    <g id="el-boca"><circle r="3" fill="#fffde7" stroke="#a66b00" stroke-width="0.7"/><path d="M-2.1,-2.1 L2.1,2.1 M2.1,-2.1 L-2.1,2.1" stroke="#a66b00" stroke-width="0.6"/></g>
+    <g id="el-toma"><circle r="1.8" fill="#fff" stroke="#a66b00" stroke-width="0.7"/><circle r="0.6" fill="#a66b00"/></g>
+    <g id="el-tue"><rect x="-1.8" y="-1.8" width="3.6" height="3.6" fill="#ef6c00" stroke="#7a3d00" stroke-width="0.5"/></g>
+    <g id="el-llave"><path d="M0,-2 L2,0 L0,2 L-2,0 Z" fill="#a66b00"/></g>
+    <g id="el-pase"><circle r="2.4" fill="none" stroke="#ad1457" stroke-width="1"/><circle r="0.8" fill="#ad1457"/></g>
+  </defs>
+
+  <!-- PILAR + ALIMENTADOR + DATOS + JABALINA -->
+  <rect x="60" y="684" width="13" height="9.2" fill="#fff59d" stroke="#a66b00" stroke-width="0.8"/>
+  <text x="76" y="683" font-size="4" font-weight="bold" fill="#a66b00">pilar (medidor + térmica)</text>
+  <polyline points="70,684 77,678 77,598 90,588 90,556 110,505 143,450" fill="none" stroke="#fbc02d" stroke-width="1.6" stroke-dasharray="4 1.5"/>
+  <polyline points="73,684 80,678 80,600 93,590 93,556 113,506 143,453" fill="none" stroke="#7e57c2" stroke-width="0.7" stroke-dasharray="2 1.5"/>
+  <g font-size="3.6" fill="#a66b00">
+    <text x="86" y="660" transform="rotate(-90 86 660)">caño Ø50 a 0.60–0.70 + Ø25 datos</text>
+  </g>
+  <text x="100" y="498" font-size="3.4" fill="#a66b00" text-anchor="middle">bajo piso</text>
+  <!-- jabalina: si el pilar ya tiene, la tierra sale de ahí con el alimentador -->
+  <circle cx="89" cy="674" r="2" fill="#fff" stroke="#2e7d32" stroke-width="0.8"/>
+  <path d="M86.5,677.5 L91.5,677.5 M87.5,679 L90.5,679" stroke="#2e7d32" stroke-width="0.6"/>
+  <text x="93" y="676" font-size="3.6" fill="#2e7d32">jabalina</text>
+
+  <!-- TABLERO PRINCIPAL + router (guardarropa, tabique este, al sur del placard) -->
+  <rect x="141.2" y="433" width="5.5" height="16" fill="#fbc02d" stroke="#a66b00" stroke-width="0.8"/>
+  <text x="139" y="440" text-anchor="end" font-size="4.5" font-weight="bold" fill="#a66b00">TABLERO</text>
+  <text x="139" y="445" text-anchor="end" font-size="3.6" fill="#a66b00">+ router</text>
+
+  <!-- PASES en el encadenado superior (etapa 1: se dejan ANTES de llenar) -->
+  <g>
+    <use href="#el-pase" x="95.7" y="564"/>     <!-- P1 · 4.00, a 0.85 de la medianera: extractor baño + aplique frente -->
+    <use href="#el-pase" x="88.9" y="115.2"/>   <!-- P2 · 17.20, a 0.65: aire living -->
+    <use href="#el-pase" x="145.5" y="264.8"/>  <!-- P3 · 12.80, a 2.30: llave living / aplique y heladera etapa 1 (2×Ø25) -->
+    <use href="#el-pase" x="136.5" y="414.4"/>  <!-- P4 · 8.40, 2×Ø40: montante PA -->
+    <use href="#el-pase" x="143.3" y="414.4"/>
+    <use href="#el-pase" x="190.9" y="482.4"/>  <!-- P5 · muro central 6.40: garage -->
+    <use href="#el-pase" x="190.9" y="394"/>    <!-- P6 · muro central 9.00: llave pasillo + bomba (2×Ø25) -->
+    <use href="#el-pase" x="190.9" y="336.2"/>  <!-- P7 · muro central 10.70: toma pasillo -->
+    <use href="#el-pase" x="190.9" y="285.2"/>  <!-- P8 · muro central 12.20: llave cocina -->
+    <use href="#el-pase" x="190.9" y="196.8"/>  <!-- P9 · muro central 14.80: llave comedor -->
+  </g>
+  <g font-size="4" font-weight="bold" fill="#ad1457">
+    <text x="92" y="577" text-anchor="end">P1</text>
+    <text x="88.9" y="108" text-anchor="middle">P2</text>
+    <text x="141" y="276" text-anchor="end">P3</text>
+    <text x="131" y="408" text-anchor="end">P4 2×Ø40</text>
+    <text x="196" y="489">P5</text>
+    <text x="184" y="406" text-anchor="end">P6</text>
+    <text x="184" y="331" text-anchor="end">P7</text>
+    <text x="184" y="281" text-anchor="end">P8</text>
+    <text x="184" y="206" text-anchor="end">P9</text>
+  </g>
+
+  <!-- BOCAS DE TECHO (en la losa, etapa 2) -->
+  <use href="#el-boca" x="127" y="527"/>      <!-- baño -->
+  <use href="#el-boca" x="107" y="465"/>      <!-- guardarropa -->
+  <use href="#el-boca" x="168.8" y="470"/>    <!-- hall -->
+  <use href="#el-boca" x="168.8" y="320"/>    <!-- pasillo -->
+  <use href="#el-boca" x="127" y="190"/>      <!-- living -->
+  <use href="#el-boca" x="254.6" y="172"/>    <!-- comedor (sobre la mesa) -->
+  <use href="#el-boca" x="254.6" y="292"/>    <!-- cocina -->
+  <use href="#el-boca" x="254.6" y="374"/>    <!-- lavadero -->
+  <!-- extractor baño (≥2.30, sobre la ducha, IPX4) · aplique garage -->
+  <rect x="78.5" y="556" width="7" height="3.6" fill="#ef6c00" stroke="#7a3d00" stroke-width="0.4"/>
+  <text x="82" y="553.5" text-anchor="middle" font-size="3.4" fill="#7a3d00">extractor</text>
+
+  <!-- LLAVES (1.10) -->
+  <use href="#el-llave" x="150" y="506"/>     <!-- baño (luz + extractor) -->
+  <use href="#el-llave" x="144" y="492"/>     <!-- guardarropa -->
+  <use href="#el-llave" x="152.6" y="440"/>   <!-- hall (combinación con pasillo) -->
+  <use href="#el-llave" x="152.6" y="276"/>   <!-- pasillo norte (combinación) -->
+  <use href="#el-llave" x="185" y="394"/>     <!-- pasillo / pie de escalera (P6) -->
+  <use href="#el-llave" x="146.5" y="258.5"/> <!-- living (P3) -->
+  <use href="#el-llave" x="196.8" y="196.8"/> <!-- comedor (P9) -->
+  <use href="#el-llave" x="196.8" y="282"/>   <!-- cocina (P8) -->
+  <use href="#el-llave" x="200" y="352"/>     <!-- lavadero -->
+  <use href="#el-llave" x="196.8" y="462"/>   <!-- garage (P5) -->
+
+  <!-- TOMAS (0.30 salvo que diga otra altura) -->
+  <use href="#el-toma" x="80" y="121.5"/>     <!-- living, junto al sillón -->
+  <use href="#el-toma" x="178" y="121.5"/>    <!-- living, rack -->
+  <use href="#el-toma" x="184.8" y="160"/>    <!-- TV (1.20) + caño datos -->
+  <use href="#el-toma" x="205" y="121.5"/>    <!-- comedor -->
+  <use href="#el-toma" x="312.5" y="160"/>    <!-- comedor pared este -->
+  <use href="#el-toma" x="261.6" y="240"/>    <!-- península (lado comedor, por piso) -->
+  <use href="#el-toma" x="312.5" y="248"/>    <!-- cocina: café / micro (1.20) -->
+  <use href="#el-toma" x="226" y="343.8"/>    <!-- cocina mesada sur (1.20) -->
+  <use href="#el-toma" x="290" y="343.8"/>    <!-- cocina mesada sur (1.20) -->
+  <use href="#el-toma" x="312.5" y="311"/>    <!-- campana (2.00) -->
+  <use href="#el-toma" x="229" y="408.5"/>    <!-- lavadero mesada / plancha (1.20) -->
+  <use href="#el-toma" x="185" y="336.2"/>    <!-- pasillo (P7) -->
+  <use href="#el-toma" x="185" y="486"/>      <!-- hall -->
+  <use href="#el-toma" x="125" y="497.4"/>    <!-- guardarropa -->
+  <use href="#el-toma" x="185" y="528"/>      <!-- baño, secador (1.20, lejos de la ducha) -->
+  <use href="#el-toma" x="196.8" y="520"/>    <!-- garage (1.20) -->
+  <g font-size="3.4" fill="#a66b00">
+    <text x="181" y="166" text-anchor="end">TV 1.20 + datos</text>
+    <text x="309" y="252" text-anchor="end">1.20</text>
+    <text x="226" y="339" text-anchor="middle">1.20</text>
+    <text x="290" y="339" text-anchor="middle">1.20</text>
+    <text x="309" y="315" text-anchor="end">campana 2.00</text>
+    <text x="261.6" y="246" text-anchor="middle">por piso</text>
+    <text x="181" y="530" text-anchor="end">1.20</text>
+    <text x="200" y="526">1.20</text>
+  </g>
+
+  <!-- ESPECIALES: circuito propio (cuadrado naranja) -->
+  <use href="#el-tue" x="92" y="121.5"/>      <!-- aire living, 2.25, pase Ø63 al exterior al OESTE de la ventana -->
+  <use href="#el-tue" x="300" y="121.5"/>     <!-- aire comedor (reserva) -->
+  <use href="#el-tue" x="206" y="343.8"/>     <!-- heladera 0.60 -->
+  <use href="#el-tue" x="285" y="343.8"/>     <!-- lavavajillas 0.40 (mueble de al lado) -->
+  <use href="#el-tue" x="209" y="408.5"/>     <!-- termotanque final 2.10 -->
+  <use href="#el-tue" x="265.7" y="408.5"/>   <!-- lavarropas 1.20 -->
+  <use href="#el-tue" x="286.1" y="408.5"/>   <!-- secarropas 1.20 -->
+  <use href="#el-tue" x="197.8" y="399"/>     <!-- bomba presurizadora 1.30 (P6) -->
+  <use href="#el-tue" x="185" y="540"/>       <!-- termotanque ETAPA 1 (baño) 2.10 → después tapa ciega o toallero eléctrico -->
+  <g font-size="3.4" fill="#7a3d00">
+    <text x="96" y="127">aire 2.25</text>
+    <text x="300" y="127.5" text-anchor="middle">aire (res.)</text>
+    <text x="206" y="339" text-anchor="middle">hel.</text>
+    <text x="285" y="339" text-anchor="middle">LV</text>
+    <text x="209" y="403" text-anchor="middle">TT</text>
+    <text x="265.7" y="403.5" text-anchor="middle">LR</text>
+    <text x="286.1" y="403.5" text-anchor="middle">SR</text>
+    <text x="201" y="404">bomba</text>
+    <text x="181" y="543" text-anchor="end">TT et.1</text>
+  </g>
+
+  <!-- GARAGE → PORTÓN Y PORTERO: caño Ø25 bajo el piso del garage, ANTES de llenar el piso (cruza el troncal por arriba, a ≥20 cm) -->
+  <polyline points="196.8,515 250,515 250,680 241,680" fill="none" stroke="#fbc02d" stroke-width="1" stroke-dasharray="2 3"/>
+  <use href="#el-tue" x="243" y="684"/>
+  <text x="246" y="676" font-size="3.4" fill="#7a3d00">motor portón + portero</text>
+
+  <!-- REFERENCIA -->
+  <g font-size="4.2" fill="#555">
+    <use href="#el-boca" x="262" y="605.0"/><text x="268" y="606.5">boca de techo</text>
+    <use href="#el-toma" x="262" y="612.0"/><text x="268" y="613.5">toma (0.30 si no dice)</text>
+    <use href="#el-tue" x="262" y="619.0"/><text x="268" y="620.5">especial, circuito propio</text>
+    <use href="#el-llave" x="262" y="626.0"/><text x="268" y="627.5">llave de luz (1.10)</text>
+    <use href="#el-pase" x="262" y="633.0"/><text x="268" y="634.5" fill="#ad1457">pase en encadenado (YA)</text>
+    <line x1="256" y1="640.0" x2="268" y2="640.0" stroke="#fbc02d" stroke-width="1.6" stroke-dasharray="4 1.5"/><text x="270" y="641.5">alimentador Ø50</text>
+  </g>
+</g>
